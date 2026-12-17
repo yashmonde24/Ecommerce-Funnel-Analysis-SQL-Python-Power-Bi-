@@ -10,7 +10,7 @@ The central question: where do orders drop off between being placed and reaching
 
 The analysis covers the full workflow — database design in SQL, exploratory analysis in Python, and a one-page interactive dashboard in Power BI.
 
-Problem Statement :
+**Problem Statement** :
 An e-commerce business cannot fix what it cannot see. This platform had no clear picture of how many orders were falling apart between being placed and reaching the customer — or why. Bad reviews were piling up, customers were not returning, and delivery problems in certain regions were going unnoticed behind a healthy-looking headline number.
 
 Objective :
